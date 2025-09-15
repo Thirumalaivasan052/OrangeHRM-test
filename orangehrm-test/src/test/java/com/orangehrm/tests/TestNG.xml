@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="orangeHRM Suite" verbose="1">
+  <test name="Login Test">
+    <classes>
+      
+      <class name="com.orangehrm.tests.LoginTest"/>
+    </classes>
+  </test>	
+</suite>
+
+

@@ -1,0 +1,12 @@
+tasks\PIMPage.class
+com\orangehrm\tests\Adv_online_check.class
+com\orangehrm\tests\Page_class.class
+tasks\LoginPage.class
+tasks\Actions_hover.class
+com\orangehrm\tests\Sample.class
+com\orangehrm\tests\LinkCheck.class
+tasks\SearchEmployeeTest.class
+Pages\LoginPage.class
+com\orangehrm\tests\Dashboard.class
+com\orangehrm\tests\LoginTest.class
+Pages\LoginTest.class

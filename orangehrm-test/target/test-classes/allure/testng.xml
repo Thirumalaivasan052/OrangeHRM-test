@@ -1,0 +1,9 @@
+
+<suite name="Suite">
+    <test name="Login Test">
+        <classes>
+            <class name="allure.LoginTest"/>
+        </classes>
+    </test>
+</suite>
+
